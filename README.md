@@ -1,5 +1,16 @@
 ## Install
 
+### Prerequest
+
+Install `tree-sitter-cli`
+
+* Install GCC
+* Install rust - `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
+* Install binstall - `curl -L --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/cargo-bins/cargo-binstall/main/install-from-binstall-release.sh | bash` or `brew install cargo-binstall`
+* Install tree-sitter-cli - `cargo binstall tree-sitter-cli`
+
+### Install
+
 You can install this configuration automatically using the following curl command:
 
 ```bash
