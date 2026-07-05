@@ -33,8 +33,10 @@ Alternatively, if you have already cloned the repository locally, run the instal
 
 ## Shortcuts
 
-> mapleader: Spacebar (<Space>)  as defined by lazy
+> mapleader: Spacebar <kbd>Space</kbd>  as defined by lazy
 
 * Change Root Interactively: <kbd>Ctrl</kbd> + <kbd>]</kbd>
 * Quick jump to charactor: <kbd>Space</kbd> + <kbd>f</kbd>
-
+* Telescope - find files: <kbd>Space</kbd> + <kbd>ff</kbd>, live grep: <kbd>Space</kbd> + <kbd>fg</kbd>
+* Copy/Cut/Paste file: <kbd>c x p</kbd>
+* Expand <kbd>E</kbd>, Collapse <kbd>W</kbd>
