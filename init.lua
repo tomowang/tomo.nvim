@@ -61,3 +61,5 @@ vim.keymap.set('n', '<leader>md', ':vertical botright terminal leaf -w %<CR>', {
     desc = 'Preview Markdown with Leaf',
     silent = true 
 })
+
+vim.keymap.set('n', '<leader>tt', "<cmd>TransparentToggle<CR>", {})
